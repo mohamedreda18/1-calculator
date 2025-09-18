@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculator</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+
+</head>
+
+<body class="bg-dark d-flex justify-content-center align-items-center vh-100">
+
+  <div class="Calculator card bg-secondary p-3 shadow-lg">
+
+    <input type="text" id="display" class="mb-3 form-control fs-3 text-end" readonly>
+
+    <div class="row g-2" >
+      <div class="col-3"><button class="btn btn-light w-100 calc-btn">7</button></div>
+      <div class="col-3"><button class="btn btn-light w-100 calc-btn">8</button></div>
+      <div class="col-3"><button class="btn btn-light w-100 calc-btn">9</button></div>
+      <div class="col-3"><button class="btn btn-warning w-100 calc-btn">/</button></div>
+
+      <div class="col-3"><button class="btn btn-light w-100 calc-btn">4</button></div>
+      <div class="col-3"><button class="btn btn-light w-100 calc-btn">5</button></div>
+      <div class="col-3"><button class="btn btn-light w-100 calc-btn">6</button></div>
+      <div class="col-3"><button class="btn btn-warning w-100 calc-btn">*</button></div>
+
+      <div class="col-3"><button class="btn btn-light w-100 calc-btn">1</button></div>
+      <div class="col-3"><button class="btn btn-light w-100 calc-btn">2</button></div>
+      <div class="col-3"><button class="btn btn-light w-100 calc-btn">3</button></div>
+      <div class="col-3"><button class="btn btn-warning w-100 calc-btn">-</button></div>
+
+      <div class="col-3"><button class="btn btn-light w-100 calc-btn">0</button></div>
+      <div class="col-3"><button class="btn btn-light w-100 calc-btn">.</button></div>
+      <div class="col-3"><button id="equals" class="btn btn-success w-100 calc-btn">=</button></div>
+      <div class="col-3"><button class="btn btn-warning w-100 calc-btn">+</button></div>
+
+    </div>
+
+    <button id="clear" class="btn btn-danger mt-3">C</button>
+  </div>
+
+
+  <script src="index.js"></script>
+  <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
